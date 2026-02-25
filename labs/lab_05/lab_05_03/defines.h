@@ -1,0 +1,12 @@
+#ifndef DEFINES_H
+#define DEFINES_H
+
+enum exit_codes
+{
+    OK_EXIT_CODE,
+    FILE_NOT_FOUND_EXIT_CODE,
+    FILE_NOT_CREATED_EXIT_CODE,
+    INVALID_ARGS_EXIT_CODE
+};
+
+#endif

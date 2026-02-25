@@ -1,0 +1,3 @@
+Result: only no
+one yes
+word no

@@ -1,0 +1,6 @@
+Result:
+strpbrk: 0 failed
+strspn: 0 failed
+strcspn: 0 failed
+strchr: 0 failed
+strrchr: 0 failed

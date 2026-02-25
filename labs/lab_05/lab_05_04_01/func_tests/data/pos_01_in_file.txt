@@ -1,0 +1,9 @@
+Mazanov
+Vlad
+5 4 5 4
+Gaev
+Dmitriy
+5 5 4 4
+Shagaev
+Andrey
+3 3 3 3

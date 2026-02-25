@@ -1,0 +1,2 @@
+Result: test yes
+check no

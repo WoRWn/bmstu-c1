@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+
+rm -f ./*.o
+rm -f ./*.exe
+rm -f ./func_tests/scripts/*.txt
+rm -f ./*.gcda
+rm -f ./*.gcno
+rm -f ./*.info
